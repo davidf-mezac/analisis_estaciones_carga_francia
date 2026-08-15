@@ -28,7 +28,19 @@ Este proyecto consiste en un análisis exploratorio y descriptivo de la red de i
 ---
 
 ## 📊 Resultados y Conclusiones
-*(Se completará con los hallazgos principales tras finalizar el análisis y las visualizaciones)*
+1. **Distribución de Potencia ⚡:**
+   - La red analizada está liderada por la **Carga Rápida (23-150 kW)**, que representa el segmento principal (~39% del total).
+   - Le siguen la **Carga Estándar (≤22 kW)** con un ~32% y la **Carga Ultra-Rápida (>150 kW)** con un ~29%, mostrando una infraestructura moderna y preparada para viajes de media y larga distancia.
+
+2. **Panorama de Operadores 🏢:**
+   - Existe una competencia muy equilibrada en la cabecera del mercado entre operadores como **Tesla**, **Powerdot**, **E-Totem**, **Driveco** y **Electra**, todos con volúmenes de instalación similares.
+   - Los operadores de escala municipal/local (como *SAINT-LOUIS*) cubren nichos específicos con menor volumen de puntos de recarga.
+
+3. **Accesibilidad y Tarifación 💳:**
+   - La oferta se encuentra distribuida casi al 50/50 entre puntos de acceso **Gratuito (Gratuit)** y de **Pago (Payant)**, con una ligera inclinación hacia las opciones gratuitas de recarga.
+
+4. **Interactividad del Dashboard 🎛️:**
+   - Mediante la segmentación por **departamento**, los usuarios pueden filtrar dinámicamente y analizar cómo cambian estos tres indicadores según la región geográfica seleccionada.
 
 ---
 
